@@ -5,7 +5,7 @@
 **2024년 2학기 · 한양대학교 데이터사이언스프로젝트 · 팀 프로젝트 (Group 3)**  
 원제: *Sustainable Diet: From the Perspective of Generational Continuity*
 
-[상세 프로젝트 기록 (Notion)](https://app.notion.com/p/42adab2831f681c2b73fe308ed365930) · [프로젝트 보고서](docs/project-report.md) · [분석 방법 및 코드 검토](docs/methodology.md)
+[상세 프로젝트 기록 (Notion)](https://app.notion.com/p/42adab2831f681c2b73fe308ed365930) · [상세 프로젝트 보고서 (Notion 전체 연구 기록)](docs/project-report.md) · [분석 방법 및 코드 검토](docs/methodology.md)
 
 > Notion은 문헌 조사, 회의별 의사결정, 발표 자료 등 상세 연구 기록이며 접근 권한이 필요할 수 있다. 이 README는 주요 연구 과정과 결과를 독립적으로 읽을 수 있도록 구성했다.
 
@@ -247,7 +247,7 @@ $$
 
 | 파일 | 설명 |
 | --- | --- |
-| [docs/project-report.md](docs/project-report.md) | 배경, 연구 과정, 피드백, 결과와 한계 |
+| [docs/project-report.md](docs/project-report.md) | Notion 연구 기록 전체 본문 및 9개 접기 항목, 가설·피드백·결과·한계 |
 | [docs/methodology.md](docs/methodology.md) | 모델 구현 및 평가, 코드 검토 |
 | [data/README.md](data/README.md) | 원본 데이터 명세 및 제공처 |
 | [scripts/reproduce_summary.py](scripts/reproduce_summary.py) | 집계 수치 재계산용 Python 스크립트 (새로 작성) |
