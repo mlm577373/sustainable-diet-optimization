@@ -72,7 +72,25 @@ flowchart TD
 
 ## 5. 저장소 안내
 
-원본 데이터는 재배포 조건과 개인 단위 정보 보호를 위해 포함하지 않는다. 팀 프로젝트 기록이며, 개인별 역할과 저작권은 임의로 확정하지 않는다.
+| 파일 | 설명 |
+| --- | --- |
+| [docs/project-report.md](docs/project-report.md) | 배경, 연구 과정, 피드백, 결과와 한계 |
+| [docs/methodology.md](docs/methodology.md) | 모델 구현 및 평가, 코드 검토 |
+| [data/README.md](data/README.md) | 원본 데이터 명세 및 제공처 |
+| [scripts/reproduce_summary.py](scripts/reproduce_summary.py) | 집계 수치 재계산용 Python 스크립트 (새로 작성) |
+| [requirements.txt](requirements.txt) | 원본 분석에 사용된 라이브러리 목록 |
+
+원본 데이터는 포함하지 않는다. 공동 작성 노트북은 팀원의 공개 동의 및 개인정보 제거 여부를 확인하기 전까지 공개 저장소에 포함하지 않는다. 개인별 역할과 저작권은 임의로 확정하지 않는다.
+
+### 집계 결과 재계산
+
+```bash
+git clone https://github.com/mlm577373/sustainable-diet-optimization.git
+cd sustainable-diet-optimization
+python scripts/reproduce_summary.py
+```
+
+이 스크립트는 추가 의존성 없이 발표의 평균 섭취량, 가격 및 저장된 회귀계수로 비용과 배출량 추정값을 계산한다. 원본 모델의 재학습이나 성능 검증을 수행하는 코드는 아니다.
 
 ## 6. 기술 스택
 
