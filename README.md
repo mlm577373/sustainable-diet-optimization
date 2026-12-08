@@ -44,6 +44,8 @@ flowchart TD
 
 두 최적화 시나리오 모두 성공한 해 1,065개가 기록되어 있다. 기존 평균과 성공 표본의 모집단은 동일한지 확인이 필요하다.
 
+![육류 섭취량 비교](results/meat-intake.svg)
+
 ### 환경·경제
 
 | 지표 | 기존 | 소고기 최소화 시나리오 |
@@ -53,6 +55,10 @@ flowchart TD
 
 배출량은 모델 추정값(약 46.9% 감소), 육류 원재료 비용은 동일 단가로 계산한 시나리오(월 36,374.48원, 약 59.5% 절감)이다. 실제 정책 효과나 총 식비 절감액이 아니다.
 
+![월 육류 비용 비교](results/monthly-meat-cost.svg)
+
+![배출량 추정 비교](results/estimated-ghg.svg)
+
 ### 지역사랑상품권 예측
 
 - 모델: RandomForestRegressor, 트리 500개, random_state=42
@@ -61,6 +67,10 @@ flowchart TD
 - 입력·타깃 모두 log1p 변환, 무작위 80:20 학습/테스트 분할
 - 저장된 테스트 결과: R² 0.50, MSE 1.24 (로그 공간)
 - 인구수와 평균연령이 중요도 상위 변수. 할인율 2.5~12.5% 시나리오를 비교했다.
+
+![랜덤포레스트 변수 중요도](results/subsidy-feature-importance.svg)
+
+> 그래프는 기존 발표와 노트북 저장 출력의 집계 수치를 다시 시각화한 것으로, 모델을 재실행한 결과가 아니다.
 
 ## 4. 한계
 
@@ -80,7 +90,33 @@ flowchart TD
 | [scripts/reproduce_summary.py](scripts/reproduce_summary.py) | 집계 수치 재계산용 Python 스크립트 (새로 작성) |
 | [requirements.txt](requirements.txt) | 원본 분석에 사용된 라이브러리 목록 |
 
-원본 데이터는 포함하지 않는다. 공동 작성 노트북은 팀원의 공개 동의 및 개인정보 제거 여부를 확인하기 전까지 공개 저장소에 포함하지 않는다. 개인별 역할과 저작권은 임의로 확정하지 않는다.
+원본 데이터는 포함하지 않는다. 원본 노트북은 팀 분석 기록으로 정리하여 보관하며, 개인별 역할과 저작권은 임의로 확정하지 않는다. 별도 라이선스를 지정하지 않았다.
+
+### 분석 노트북
+
+| Notebook | 내용 |
+| --- | --- |
+| [01_health_optimization.ipynb](notebooks/01_health_optimization.ipynb) | 개인별 영양 및 선형계획법 |
+| [02_environment_analysis.ipynb](notebooks/02_environment_analysis.ipynb) | 배출량 전처리, 상관분석, 회귀 |
+| [03_economy_analysis.ipynb](notebooks/03_economy_analysis.ipynb) | 가격 분석 및 비용 추정 |
+| [04_subsidy_prediction.ipynb](notebooks/04_subsidy_prediction.ipynb) | 지역별 상품권 데이터 결합, 랜덤포레스트 |
+| [results/](results/) | 기존 결과의 요약 그래프 |
+
+원본 코드의 분석 로직과 알려진 한계를 보존했다. Colab 연결, 저장된 출력, 개인 메타데이터는 제거했으며, 데이터 경로를 data/raw/로 통일했다. 개인 단위 중간 결과는 data/processed/에 생성된다. 모델 재실행은 하지 않았다. 원자료를 별도로 확보한 경우에만 노트북을 실행할 수 있다.
+
+### 저장소 구조
+
+```text
+sustainable-diet-optimization/
+├── README.md
+├── notebooks/          # 원본 분석 노트북 4개 (정리본)
+├── docs/               # 프로젝트 기록 및 방법론
+├── data/               # 데이터 안내 (원자료 미포함)
+├── results/            # 기존 집계 결과 시각화
+├── scripts/            # 집계 결과 재계산 코드
+├── requirements.txt
+└── .gitignore
+```
 
 ### 집계 결과 재계산
 
