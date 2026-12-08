@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" role="img" aria-label="Estimated GHG under two scenarios"><rect width="900" height="242" rx="14" fill="#fff"/><g font-family="Arial, sans-serif" fill="#172334"><text x="30" y="35" font-size="22" font-weight="bold">Estimated GHG under two scenarios</text><text x="30" y="60" font-size="13" fill="#475569">Original presentation scale; physical unit not verified</text>
+<rect x="30" y="79" width="13" height="13" rx="2" fill="#64748b"/><text x="49" y="90" font-size="12">Baseline</text>
+<rect x="280" y="79" width="13" height="13" rx="2" fill="#0f766e"/><text x="299" y="90" font-size="12">Minimize beef</text>
+<text x="30" y="134" font-size="14" font-weight="bold">Estimated GHG</text>
+<rect x="190" y="118" width="500.00" height="18" rx="3" fill="#64748b"/><text x="698" y="132" font-size="13">368.3003</text>
+<rect x="190" y="143" width="265.50" height="18" rx="3" fill="#0f766e"/><text x="463.5029061882382" y="157" font-size="13">195.5696</text>
+<text x="30" y="222" font-size="12" fill="#475569">Source: 2024 presentation. Relative decrease 46.9%; model estimate, not observed emissions.</text></g></svg>
