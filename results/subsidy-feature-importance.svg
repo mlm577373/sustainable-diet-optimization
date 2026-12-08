@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 467" role="img" aria-label="Random forest feature importance"><rect width="900" height="467" rx="14" fill="#fff"/><g font-family="Arial, sans-serif" fill="#172334"><text x="30" y="35" font-size="22" font-weight="bold">Random forest feature importance</text><text x="30" y="60" font-size="13" fill="#475569">Mobile voucher recharge amount prediction (log target)</text>
+<rect x="30" y="79" width="13" height="13" rx="2" fill="#64748b"/><text x="49" y="90" font-size="12">Impurity-based importance</text>
+<text x="30" y="134" font-size="14" font-weight="bold">Population</text>
+<rect x="190" y="118" width="500.00" height="18" rx="3" fill="#64748b"/><text x="698" y="132" font-size="13">0.3186</text>
+<text x="30" y="184" font-size="14" font-weight="bold">Average age</text>
+<rect x="190" y="168" width="263.44" height="18" rx="3" fill="#64748b"/><text x="461.44030333276834" y="182" font-size="13">0.1679</text>
+<text x="30" y="234" font-size="14" font-weight="bold">Discount rate</text>
+<rect x="190" y="218" width="212.47" height="18" rx="3" fill="#64748b"/><text x="410.47261404797325" y="232" font-size="13">0.1354</text>
+<text x="30" y="284" font-size="14" font-weight="bold">Sex ratio</text>
+<rect x="190" y="268" width="211.85" height="18" rx="3" fill="#64748b"/><text x="409.85270281298455" y="282" font-size="13">0.1350</text>
+<text x="30" y="334" font-size="14" font-weight="bold">Household size</text>
+<rect x="190" y="318" width="206.93" height="18" rx="3" fill="#64748b"/><text x="404.92793963477027" y="332" font-size="13">0.1319</text>
+<text x="30" y="384" font-size="14" font-weight="bold">Average income</text>
+<rect x="190" y="368" width="174.70" height="18" rx="3" fill="#64748b"/><text x="372.7019717885459" y="382" font-size="13">0.1113</text>
+<text x="30" y="447" font-size="12" fill="#475569">Source: saved notebook output; importance does not establish a causal effect.</text></g></svg>
