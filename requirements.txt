@@ -1,0 +1,9 @@
+# Dependencies of the historical analysis notebooks (versions not verified).
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+statsmodels
+jupyter
