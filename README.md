@@ -5,9 +5,7 @@
 **2024년 2학기 · 한양대학교 데이터사이언스프로젝트 · 팀 프로젝트 (Group 3)**  
 원제: *Sustainable Diet: From the Perspective of Generational Continuity*
 
-[상세 프로젝트 기록 (Notion)](https://app.notion.com/p/42adab2831f681c2b73fe308ed365930) · [상세 프로젝트 보고서 (Notion 전체 연구 기록)](docs/project-report.md) · [분석 방법 및 코드 검토](docs/methodology.md)
-
-> Notion은 문헌 조사, 회의별 의사결정, 발표 자료 등 상세 연구 기록이며 접근 권한이 필요할 수 있다. 이 README는 주요 연구 과정과 결과를 독립적으로 읽을 수 있도록 구성했다.
+[상세 프로젝트 보고서](docs/project-report.md) · [분석 방법 및 코드 검토](docs/methodology.md)
 
 ## 1. 프로젝트 개요 및 문제 정의
 
@@ -67,7 +65,7 @@
 | 식습관이 다음 세대에 전승되는지 입증하기 어렵다. | 다음 세대에 남기는 건강·환경·경제 조건으로 지속 가능성 정의 재정리 | 세대 간 장기 추적 |
 | 최종 발표에 설명 없는 그래프와 정보가 많다. | 12월 19일 회고에서 결과의 의미를 설명하고 실패한 가설을 부록에 기록하는 방향 논의 | 후속 보고 및 시각화 개선 |
 
-위 표는 제안 발표 피드백 PDF와 이후 회의록, 작업 문서 및 Notion 기록을 대조한 것이다. 논의한 개선안과 실제 분석에 반영한 내용을 구분했으며 모든 피드백이 해결된 것은 아니다.
+위 표는 제안 발표 피드백 PDF와 이후 회의록, 작업 문서을 대조한 것이다. 논의한 개선안과 실제 분석에 반영한 내용을 구분했으며 모든 피드백이 해결된 것은 아니다.
 
 ### 주요 의사결정 타임라인 (2024)
 
@@ -247,7 +245,7 @@ $$
 
 | 파일 | 설명 |
 | --- | --- |
-| [docs/project-report.md](docs/project-report.md) | Notion 연구 기록 전체 본문 및 9개 접기 항목, 가설·피드백·결과·한계 |
+| [docs/project-report.md](docs/project-report.md) | 상세 연구 기록 및 9개 접기 항목, 가설·피드백·결과·한계 |
 | [docs/methodology.md](docs/methodology.md) | 모델 구현 및 평가, 코드 검토 |
 | [data/README.md](data/README.md) | 원본 데이터 명세 및 제공처 |
 | [scripts/reproduce_summary.py](scripts/reproduce_summary.py) | 집계 수치 재계산용 Python 스크립트 (새로 작성) |
@@ -301,7 +299,6 @@ Python · pandas · NumPy · SciPy · scikit-learn · Matplotlib · seaborn · J
 
 ### 연구 기록 및 자료
 
-- [Notion 상세 연구 기록](https://app.notion.com/p/42adab2831f681c2b73fe308ed365930) (열람 권한이 필요할 수 있음)
 - 원본 자료: LiteratureReview_Group3.docx, Meeting log - Group #3#.docx, Proposal Presentation PPT.pdf, DSP24_ProposalFeedback_Group3.pdf, dsp project.docx, FinalPPT.pdf. 팀 내부 자료의 공유 권한을 변경하거나 공개 복제하지 않았다.
 - [상세 보고서](docs/project-report.md) · [분석 방법 및 코드 검토](docs/methodology.md) · [데이터 출처](data/README.md)
 
